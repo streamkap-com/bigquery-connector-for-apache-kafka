@@ -48,7 +48,7 @@
         <com.google.auto.value.version>1.10.2</com.google.auto.value.version>
         <confluent.version>7.9.5</confluent.version>
         <debezium.version>2.3.0.Final</debezium.version>
-        <jackson.version>2.21.7</jackson.version>
+        <jackson.version>2.21.10</jackson.version>
         <jetty.version>9.4.57.v20241219</jetty.version>
         <kafka.version>3.9.2</kafka.version>
         <kafka.scala.version>2.12</kafka.scala.version>
